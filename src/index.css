@@ -1,0 +1,321 @@
+body {
+  margin: 0;
+  /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif; */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* background-color: white; */
+  background-color: #F5F7FA;
+  font-family: 'Inter', sans-serif !important;
+  
+}
+html{
+  font-family: 'Inter', sans-serif !important
+}
+
+/* body, html {
+  font-family: 'Inter', sans-serif;
+} */
+
+code {
+  /* font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace; */
+    font-family: 'Inter', sans-serif
+}
+
+.ant-table table{
+  border-spacing: 0 0px !important;
+  /* padding: 0px 10px 0px 10px !important; */
+  table-layout: auto !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.ant-table-tbody > tr > td {
+  font-family: 'Inter', sans-serif;
+  /* You can adjust the height as needed */
+  /* height: 30px !important; */
+  line-height: 2px !important; /* Adjust line height to center text vertically */
+  /* padding: 5px 10px !important; Adjust padding to control cell content alignment */
+}
+
+.ant-table-thead .ant-table-cell {
+  background-color: white !important;
+  font-size: 14px !important;
+  font-weight: bold !important;
+  font-family: 'Inter', sans-serif;
+  /* padding: 4px !important; */
+  /* display: none !important; */
+}
+
+.ant-table-wrapper .ant-table-tbody >tr >td{
+  border-bottom: none !important;
+  font-family: 'Inter', sans-serif;
+}
+.table-row-clickable {
+  cursor: pointer !important;
+}
+
+/* .ant-table-thead > tr > th {
+  border-top: 1px solid #F0F3F7 !important;
+
+} */
+
+/* commented 27th sept */
+.ant-table-tbody > tr.ant-table-row-level-0 > td {
+  font-family: 'Inter', sans-serif;
+  /* border-top: 1px solid #F0F3F7 !important; */
+  /* border-top: none !important; */
+  border-bottom: 1px solid #F0F3F7 !important;
+  border: none;
+  /* padding: 15px 5px !important; */
+  /* padding: 15px 5px;   */
+  height: 5px !important;
+}
+
+.ant-space-gap-row-middle {
+  row-gap: 0px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* .ant-space-gap-col-middle {
+  column-gap: 12px;
+} */
+.custom-table {
+  font-family: 'Inter', sans-serif;
+  .ant-table-tbody > tr > td {
+    /* padding: 10px;  */
+    width: 100%;
+    overflow-X: auto;
+    font-family: 'Inter', sans-serif;
+    
+  }
+}
+.clsTable {
+  margin-left: 15px;
+  width: 98%;
+  position: relative;
+  border-radius: 10px !important;
+  padding: 0px 7px 0px 7px;
+  font-family: 'Inter', sans-serif;
+}
+
+.ant-table-tbody > tr:first-child > td {
+  border-top: none !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.ant-table-tbody > tr > td {
+  border-top: none !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.clsTable td:first-child {
+  border-left: 2px solid #F0F3F7 !important;
+  font-family: 'Inter', sans-serif;
+ }
+ 
+.clsTable td:last-child {
+  border-right: 2px solid #F0F3F7 !important;
+  font-family: 'Inter', sans-serif;
+}
+
+/* p{
+  color: rgba(153, 153, 153, 1);
+  font-weight: 500;
+  font-size: 12px;
+  margin: 0px !important;
+} */
+
+/* Add this CSS to your stylesheet or component styles */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  font-family: 'Inter', sans-serif;
+}
+
+.interFont{
+  font-family: 'Inter', sans-serif !important;
+}
+
+.ant-table-content::-webkit-scrollbar {
+  width: 8px;
+  height: 5px;
+  /* width of the entire scrollbar */
+}
+
+.ant-table-content::-webkit-scrollbar-track {
+  background: #fafafa;
+  /* color of the tracking area */
+}
+
+.ant-table-content::-webkit-scrollbar-thumb {
+  background-color:#C1C1C1;
+  /* color of the scroll thumb */
+  border-radius: 20px;
+  height: 3px;
+  /* roundness of the scroll thumb */
+  /* creates padding around scroll thumb */
+}
+
+
+
+.radioFont{
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+}
+.subTitleFont{
+  font-family: 'Inter', sans-serif !important;
+  font-size: 14px !important;
+}
+.buttonFont{
+  font-family: 'Inter', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600;
+}
+.clsTitle{
+  padding-left: 22px;
+  position: relative;
+  font-size: 15px !important;
+  padding-bottom: 4px;
+  font-weight: 500 !important;
+  margin-top: 22px !important;
+  font-family: 'Inter', sans-serif !important;
+ /* margin-bottom: 4px !important; */
+}
+
+
+.clsModeRow{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 22px;
+  padding-right: 20px;
+  padding-bottom: 2px;
+  font-family: 'Inter', sans-serif;
+}
+
+.clsTabHomeRow{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white !important;
+  border-radius: 4px 4px 0px 0px;
+  padding: 0px 12px 0px 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.clsHomeRowRight{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.clsHomeRowRightSearch{
+  display: flex;
+  justify-content: flex-end;
+  font-family: 'Inter', sans-serif !important;
+
+  /* align-items: flex-end ; */
+  padding-top: 0px;
+  /* border: red solid 1px; */
+ width: 212px;
+ float: right;
+ /* margin-left: 400px; */
+
+ /* position: relative;
+ left:1650px; 
+ top:217px; */
+}
+
+.searchOuterContainer {
+  border: black solid 1px;
+ width: 300px;
+
+}
+
+.ant-table-wrapper .ant-table-pagination.ant-pagination {
+  margin: 0px !important;
+  background-color: white !important;
+  padding: 8px !important;
+  border-radius: 0px 0px 4px 4px;
+  font-family: 'Inter', sans-serif !important;
+
+}
+
+.paginationCls{
+  display: flex;
+  justify-content: end;
+  background-color: white;
+  padding: 0px 20px 15px 0px !important;
+  font-family: 'Inter', sans-serif !important;
+
+}
+
+.ant-btn{
+  padding: 5px 12px, 5px 12px !important;
+  /* padding: none !important; */
+  font-family: 'Inter', sans-serif !important;
+
+}
+
+.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled){
+  border: 1px, 0px, 1px, 1px !important;
+  border-color: rgba(5, 101, 255, 1) !important;
+  background-color: rgba(222, 234, 255, 1) !important;
+  color: rgba(41, 43, 47, 1) !important;
+  padding: 5px, 4px, 5px, 4px !important;
+  font-family: 'Inter', sans-serif !important;
+
+}
+
+.clsElipsis{
+  white-space : nowrap;
+  overflow : hidden;
+  text-overflow : ellipsis;
+  color : rgba(0, 0, 0, 0.88);
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  list-style: none;
+  font-family: 'Inter', sans-serif !important;
+
+  /* font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans',sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol','Noto Color Emoji'; */
+}
+
+.searchComponent{
+  text-align: right !important; /* Align text to the right within the div */
+  float: right !important; /* Float the div to the right */
+  /* You can also use margin or padding to control spacing */
+  margin-left: 650px !important; /* Add right margin for spacing */
+}
+
+.tangibleSearch{
+  font-family: 'Inter', sans-serif !important;
+  text-align: right !important; /* Align text to the right within the div */
+  float: right !important; /* Float the div to the right */
+  /* You can also use margin or padding to control spacing */
+  margin-left: 598px !important; /* Add right margin for spacing */
+}
+/* .ant-btn.ant-btn-icon-only .anticon {
+  font-size: none !important;
+}
+
+.clsApproveBtn{
+  background-color: #F2F9F2;
+  border-color : #C0E3BF;
+  color: #4AA147;
+  box-shadow: none;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.clsRejectBtn{
+  background-color: #FDF3F2;
+  border-color : #EC8F8C;
+  color: #DF4440;
+  box-shadow: none;
+  width: 24px !important;
+  height: 24px !important;
+} */
+
